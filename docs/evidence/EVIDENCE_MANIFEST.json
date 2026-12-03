@@ -1,0 +1,86 @@
+[
+  {
+    "source": "models/experiment_28j_release/release_manifest.json",
+    "exported_file": "models/experiment_28j_release/release_manifest.json",
+    "original_sha256": "6541a81dc8910712e972f972600e85a54929a8ea4d45b3d46cb29a98f516434d",
+    "exported_sha256": "cb0bb0e851be3a5a7c768e7d468572884197a77b3286f807dc84284bd793fafb"
+  },
+  {
+    "source": "results/experiment_28j_af/experiment_28j_af_summary.json",
+    "exported_file": "results/experiment_28j_af/experiment_28j_af_summary.json",
+    "original_sha256": "3201cd024eb411b80735d5a82403c6d3942c9cb24e776a052621f1b70de3ac74",
+    "exported_sha256": "975e1d4920c6887d2dd595efdd879cdf9796351c8ecd18b9f8562b461287c852"
+  },
+  {
+    "source": "results/experiment_28j_aj2/experiment_28j_aj2_corrected_summary.json",
+    "exported_file": "results/experiment_28j_aj2/experiment_28j_aj2_corrected_summary.json",
+    "original_sha256": "08c2f01d44f83b9d4716cfc7a522535fdb2599bf3ec066f7d6412f5aa71e7ad3",
+    "exported_sha256": "bcd48ca2e5a57573b1bd39100e27ee78bfe051404c5f8bf3f657d7b1ad12b9fd"
+  },
+  {
+    "source": "results/experiment_28j_ak/experiment_28j_ak_summary.json",
+    "exported_file": "results/experiment_28j_ak/experiment_28j_ak_summary.json",
+    "original_sha256": "a37314e3fef2c52d53e639c32f1d93cb63578148c148b4ee7b14d8e21680da1a",
+    "exported_sha256": "4bc6801a121ecdd21988f7bb414b69426e0b217526bcb42d4725a52fdcfe0498"
+  },
+  {
+    "source": "results/experiment_29a/training_summary.json",
+    "exported_file": "results/experiment_29a/training_summary.json",
+    "original_sha256": "44a8ca0c8ab9be99a8a90b2930a3c4169f2c136c02477ae967538b942d39b6e8",
+    "exported_sha256": "59ef8249e1cc574b47277111f917b8fd2662c2a8ab42f4c7a241c4ab5336d1a0"
+  },
+  {
+    "source": "results/experiment_29a_4/summary.json",
+    "exported_file": "results/experiment_29a_4/summary.json",
+    "original_sha256": "c4f483b0f080aaf0695665e02d280e6b494d8a07ca7977e00c0de20d7d65e800",
+    "exported_sha256": "a4433315caff44b6c26d297735565cf837f4a45d35eb3487da46e0473daffe30"
+  },
+  {
+    "source": "results/experiment_29a_5/final_summary.json",
+    "exported_file": "results/experiment_29a_5/final_summary.json",
+    "original_sha256": "dd5c545e86da07bc872ee38e95edb3adc14a141b41bfb6d817218517f3534b6a",
+    "exported_sha256": "d6eeb6a0802641298fd3cb2a425aac8c7db30e4e844aac15f5923f99c5cf3a50"
+  },
+  {
+    "source": "results/experiment_29b_d_final_holdout/summary.json",
+    "exported_file": "results/experiment_29b_d_final_holdout/summary.json",
+    "original_sha256": "c8ff3f39db4be1f8619d3c681262c6e63470909c71a94a92475827e795b450ff",
+    "exported_sha256": "f91f2138d60c7931a4e610c8a04d77197846064a05cdf9b0fc514e4058a68532"
+  },
+  {
+    "source": "results/experiment_29c_b_final_holdout/summary.json",
+    "exported_file": "results/experiment_29c_b_final_holdout/summary.json",
+    "original_sha256": "6a4251746fffec38286593ee1e9e5ad03c0cfbff3693f9e23956e8173a1dc758",
+    "exported_sha256": "e9649f08013ccb0ab1d1844d8f4762bc817a56d0b0feacfc96009c08c23c49d2"
+  },
+  {
+    "source": "results/experiment_29d_d_final_holdout/summary.json",
+    "exported_file": "results/experiment_29d_d_final_holdout/summary.json",
+    "original_sha256": "f4ad77b79899e70c9f99a9ba1aae0389656ba5fa2d74f3dabb936077c39af4d1",
+    "exported_sha256": "be4153ce7fea5ca382ab4ad980b012ce285b64c4eb49310dd7f0b65f134957f1"
+  },
+  {
+    "source": "results/experiment_29e_d_final_holdout/summary.json",
+    "exported_file": "results/experiment_29e_d_final_holdout/summary.json",
+    "original_sha256": "07f2a4d6438a5a98290af639b6181aa89029237750cd01a90fc1160e544f9e23",
+    "exported_sha256": "77d6dab1745e0730dd44c712766e935d2e52a41627fc740aec031d457e1d83eb"
+  },
+  {
+    "source": "results/experiment_29f_c1/summary.json",
+    "exported_file": "results/experiment_29f_c1/summary.json",
+    "original_sha256": "0adc23eed16c5b29077fa78b530aeff5c4ca4ebe54d3a36a743d8874761bb78b",
+    "exported_sha256": "028674019ccf0697f33b1f5a3649099ece3cec3d3f608898a9f5a8648d91654a"
+  },
+  {
+    "source": "results/experiment_30b_noise_specialist/training_history.csv",
+    "exported_file": "results/experiment_30b_noise_specialist/training_history.csv",
+    "original_sha256": "a1113692e87fb0322b20619ae6e647170bd60207ec87638ccef223a69b4e3988",
+    "exported_sha256": "a1113692e87fb0322b20619ae6e647170bd60207ec87638ccef223a69b4e3988"
+  },
+  {
+    "source": "results/experiment_30b_noise_specialist/pipeline_test_report.json",
+    "exported_file": "results/experiment_30b_noise_specialist/pipeline_test_report.json",
+    "original_sha256": "cb836d73a54919971e7ef71fb2d9219092b06abc51814aefa9f94abd9cc9841e",
+    "exported_sha256": "5d24a47be323136db30021ad81a5fe8cc79ecb0d9ae2a0d6832548e3a755b292"
+  }
+]

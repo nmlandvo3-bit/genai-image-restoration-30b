@@ -1,0 +1,219 @@
+{
+  "experiment": "29B-D",
+  "status": "FINAL_HOLDOUT_COMPLETE",
+  "final_decision": "PASS_FINAL_29B",
+  "evaluation_set": "29B final holdout",
+  "first_final_use": true,
+  "samples": 61,
+  "sources": 18,
+  "candidate": {
+    "checkpoint": "models/experiment_29b_deblur_specialist/best_motion_gaussian_finetune.pt",
+    "checkpoint_sha256": "71754c8deda6519604f640a18c6f0685bb45f5c8031419a11b90406adeb503eb",
+    "epoch": 12,
+    "canonical_output": "GT-mask localized merge"
+  },
+  "baseline": {
+    "whole_psnr": {
+      "mean": 36.29946157576537,
+      "median": 35.458915583225455,
+      "min": 19.946719469589993,
+      "max": 63.15956679313799
+    },
+    "whole_ssim": {
+      "mean": 0.9656028667106576,
+      "median": 0.9838442065702324,
+      "min": 0.8275745254021826,
+      "max": 0.9996220251914959
+    },
+    "inside_psnr": {
+      "mean": 22.00015711161811,
+      "median": 21.3358452445293,
+      "min": 12.882371403214341,
+      "max": 48.93884647623854
+    },
+    "inside_mae": {
+      "mean": 18.80989434004672,
+      "median": 15.655974728145313,
+      "min": 0.6369257653661323,
+      "max": 48.53705138135812
+    }
+  },
+  "pretrained_motion": {
+    "inside_psnr": {
+      "mean": 22.10647557890145,
+      "median": 21.473508684383944,
+      "min": 12.866495671863003,
+      "max": 48.93884647623854
+    }
+  },
+  "finetuned_raw": {
+    "whole_psnr": {
+      "mean": 38.538183946029704,
+      "median": 38.80146081167532,
+      "min": 22.165137775907926,
+      "max": 57.096675713621934
+    },
+    "whole_ssim": {
+      "mean": 0.9702712107894164,
+      "median": 0.985558886057075,
+      "min": 0.8562615580907584,
+      "max": 0.999211521462584
+    },
+    "inside_psnr": {
+      "mean": 24.82130300503564,
+      "median": 24.085046725390583,
+      "min": 14.166033221239019,
+      "max": 48.811182575669804
+    },
+    "inside_mae": {
+      "mean": 12.86840628515511,
+      "median": 10.675987193169691,
+      "min": 0.6453607554524986,
+      "max": 39.710689388071266
+    },
+    "outside_mae": {
+      "mean": 0.0861932717223258,
+      "median": 0.05977978407051196,
+      "min": 0.011202688439530038,
+      "max": 0.49265018691335005
+    },
+    "mean_whole_psnr_delta_vs_baseline_db": 2.2387223702643353
+  },
+  "finetuned_localized": {
+    "whole_psnr": {
+      "mean": 39.1206074691829,
+      "median": 38.85902390194642,
+      "min": 22.203936289164893,
+      "max": 63.03190289256925
+    },
+    "whole_ssim": {
+      "mean": 0.9710270501374516,
+      "median": 0.9859339183004915,
+      "min": 0.8568032842481617,
+      "max": 0.999609783757197
+    },
+    "inside_psnr": {
+      "mean": 24.82130300503564,
+      "median": 24.085046725390583,
+      "min": 14.166033221239019,
+      "max": 48.811182575669804
+    },
+    "inside_mae": {
+      "mean": 12.86840628515511,
+      "median": 10.675987193169691,
+      "min": 0.6453607554524986,
+      "max": 39.710689388071266
+    },
+    "outside_mae": {
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "mean_inside_psnr_delta_db": 2.821145893417533,
+    "median_inside_psnr_delta_db": 2.5072086681134103,
+    "inside_improved_count": 59,
+    "inside_improved_fraction": 0.9672131147540983,
+    "mean_inside_mae_ratio_to_baseline": 0.6841296422254729,
+    "mean_whole_psnr_delta_db": 2.8211458934175315,
+    "mean_inside_psnr_gain_over_pretrained_db": 2.714827426134193,
+    "beats_pretrained_count": 59,
+    "beats_pretrained_fraction": 0.9672131147540983
+  },
+  "acceptance": {
+    "criteria_sha256": "575532cb8462c7bf3e9c814688d7db274c1319181f61136bae0ba57996234179",
+    "primary": [
+      {
+        "name": "mean_inside_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.821145893417533,
+        "threshold": 1.5,
+        "passed": true
+      },
+      {
+        "name": "median_inside_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.5072086681134103,
+        "threshold": 1.0,
+        "passed": true
+      },
+      {
+        "name": "inside_improved_fraction",
+        "direction": ">=",
+        "value": 0.9672131147540983,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "mean_inside_mae_ratio_to_baseline",
+        "direction": "<=",
+        "value": 0.6841296422254729,
+        "threshold": 0.85,
+        "passed": true
+      },
+      {
+        "name": "mean_localized_whole_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.8211458934175315,
+        "threshold": 1.5,
+        "passed": true
+      },
+      {
+        "name": "localized_mean_outside_mae",
+        "direction": "<=",
+        "value": 0.0,
+        "threshold": 1e-09,
+        "passed": true
+      },
+      {
+        "name": "mean_inside_psnr_gain_over_pretrained_db",
+        "direction": ">=",
+        "value": 2.714827426134193,
+        "threshold": 1.0,
+        "passed": true
+      },
+      {
+        "name": "beats_pretrained_fraction",
+        "direction": ">=",
+        "value": 0.9672131147540983,
+        "threshold": 0.85,
+        "passed": true
+      }
+    ],
+    "raw_diagnostic": [
+      {
+        "name": "raw_mean_outside_mae",
+        "direction": "<=",
+        "value": 0.0861932717223258,
+        "threshold": 0.5,
+        "passed": true
+      },
+      {
+        "name": "raw_mean_whole_psnr_delta_vs_baseline_db",
+        "direction": ">=",
+        "value": 2.2387223702643353,
+        "threshold": 0.0,
+        "passed": true
+      }
+    ],
+    "all_primary_pass": true,
+    "all_raw_diagnostic_pass": true
+  },
+  "frozen_chain": {
+    "acceptance_criteria_sha256": "575532cb8462c7bf3e9c814688d7db274c1319181f61136bae0ba57996234179",
+    "c1_candidate_freeze_sha256": "3cf4e5446e7a27dfe0711ee7923a0dcdfbc4819ecc351a951bfaaafdc3d83b2c",
+    "c2_per_sample_sha256": "08431f7903525100052126e046c8949adead294c5f3fafb8354a78909ed60f8e",
+    "c2_summary_sha256": "ef15fe9d61b251edaa7d23423676e392da4347bdeab477a0ee28c52c85fe238c",
+    "candidate_checkpoint_sha256": "71754c8deda6519604f640a18c6f0685bb45f5c8031419a11b90406adeb503eb",
+    "pretrained_motion_sha256": "194e38fb5b607c9dc5a5b3e08e65b2e79ee2bf0ef5048e0612f6b2ff2f79da31",
+    "holdout_manifest_sha256": "23d60076826663499f469a35213f3ad375613a3aee8fa50ebced8fe694c675ec",
+    "access_marker_sha256": "59367272e139d32413b2daf514880f0b611c9c346f23f78164a011539120d88d"
+  },
+  "holdout_policy": {
+    "used_for_training": false,
+    "used_for_checkpoint_selection": false,
+    "used_for_threshold_tuning": false,
+    "post_holdout_tuning_permitted": false
+  },
+  "per_sample_csv": "results/experiment_29b_d_final_holdout/per_sample_metrics.csv"
+}

@@ -1,0 +1,78 @@
+{
+  "experiment": "28J-AK",
+  "status": "PASS_FINAL_END_TO_END_REGRESSION",
+  "production": {
+    "pipeline": "scripts/final_restoration_pipeline.py",
+    "pipeline_sha256": "44864649e62077aa716e93ecf366e3b95e61d11f3ead8bf0ff176e7042a5a9bc",
+    "release_detector": "models/experiment_28j_release/damage_detector_28j_final.pt",
+    "detector_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+    "mask_threshold": 0.5,
+    "routing_gate": 0.0025,
+    "routing_comparison": ">="
+  },
+  "preserve_case": {
+    "input": "data/experiment_28j_t/raw/Flickr2K/000859.png",
+    "expected_fraction": 0.0,
+    "observed_fraction": 0.0,
+    "decision": "preserve",
+    "restormer_applied": false,
+    "pixel_identical": true,
+    "runtime_seconds": 4.513424299992039,
+    "checks": {
+      "checkpoint": true,
+      "mask_threshold": true,
+      "gate_threshold": true,
+      "feather_radius": true,
+      "policy_frozen": true,
+      "decision": true,
+      "restormer_not_applied": true,
+      "fraction_matches_reference": true,
+      "saved_mask_fraction_matches_report": true,
+      "output_pixel_identical": true,
+      "same_dimensions": true
+    },
+    "pass": true
+  },
+  "restore_case": {
+    "input": "data/experiment_28j_n/damaged/damaged_001_0001_noise_region.png",
+    "expected_fraction": 0.009994204234400313,
+    "observed_fraction": 0.009994204234400313,
+    "decision": "restormer",
+    "restormer_applied": true,
+    "modified_pixels": 25722,
+    "mean_absolute_pixel_difference": 0.006554685026907249,
+    "maximum_absolute_pixel_difference": 5,
+    "runtime_seconds": 21.452408099998138,
+    "checks": {
+      "checkpoint": true,
+      "mask_threshold": true,
+      "gate_threshold": true,
+      "feather_radius": true,
+      "policy_frozen": true,
+      "decision": true,
+      "restormer_applied": true,
+      "fraction_matches_reference": true,
+      "fraction_above_gate": true,
+      "saved_mask_fraction_matches_report": true,
+      "mask_nonzero": true,
+      "same_dimensions": true,
+      "output_modified": true
+    },
+    "pass": true
+  },
+  "immutability": {
+    "checks": {
+      "pipeline_unchanged": true,
+      "detector_unchanged": true,
+      "old_deployment_unchanged": true
+    },
+    "pass": true,
+    "old_deployment_sha256": "bf0ed3d9462399c43b1f5dfd611a1140f2e21fd0878179e3e7cbb2af406d3375"
+  },
+  "aj2_detector_parity": "PASS_PRODUCTION_DETECTOR_PARITY",
+  "final_clean_confirmation": "PASS_FINAL_CLEAN_CONFIRMATION",
+  "final_clean_250_used": false,
+  "threshold_tuning_performed": false,
+  "model_selection_performed": false,
+  "production_modified_during_test": false
+}

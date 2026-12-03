@@ -1,0 +1,370 @@
+{
+  "experiment": "29A-4",
+  "status": "PREDICTED_MASK_VALIDATION_COMPLETE",
+  "evaluation_set": "29A validation only",
+  "validation_samples": 1251,
+  "production_pipeline": "scripts/final_restoration_pipeline.py",
+  "production_pipeline_sha256": "44864649e62077aa716e93ecf366e3b95e61d11f3ead8bf0ff176e7042a5a9bc",
+  "detector_checkpoint": "models/experiment_28j_release/damage_detector_28j_final.pt",
+  "detector_checkpoint_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+  "detector_configuration": {
+    "input_size": 512,
+    "tile_size": 640,
+    "overlap_fraction": 0.125,
+    "tile_batch_size": 8,
+    "mask_threshold": 0.5,
+    "routing_gate": 0.0025
+  },
+  "classifier_checkpoint": "models/experiment_29a_damage_classifier/best_mask_aware_resnet18.pt",
+  "classifier_sha256": "2c7f4e796fd75616c55352c6a6d6a272a4936fc0875acf7fed08b123c14dde37",
+  "classifier_best_epoch": 18,
+  "classifier_input": "RGB + frozen 28J predicted binary mask",
+  "detector_routing": {
+    "clean": {
+      "total": 499,
+      "routed": 11,
+      "route_rate": 0.022044088176352707
+    },
+    "noise": {
+      "total": 194,
+      "routed": 194,
+      "route_rate": 1.0
+    },
+    "blur": {
+      "total": 154,
+      "routed": 154,
+      "route_rate": 1.0
+    },
+    "scratch": {
+      "total": 156,
+      "routed": 156,
+      "route_rate": 1.0
+    },
+    "missing": {
+      "total": 136,
+      "routed": 136,
+      "route_rate": 1.0
+    },
+    "irregular": {
+      "total": 112,
+      "routed": 112,
+      "route_rate": 1.0
+    }
+  },
+  "detector_damaged_route_recall": 1.0,
+  "clean_false_route_rate": 0.022044088176352707,
+  "classifier_predicted_mask_metrics": {
+    "accuracy": 0.9416466826538769,
+    "macro_f1": 0.9113884706632428,
+    "balanced_accuracy": 0.9186605152036623,
+    "per_class": {
+      "clean": {
+        "precision": 1.0,
+        "recall": 0.9779559118236473,
+        "f1": 0.9888551165146909,
+        "support": 499
+      },
+      "noise": {
+        "precision": 1.0,
+        "recall": 0.9948453608247423,
+        "f1": 0.9974160206718347,
+        "support": 194
+      },
+      "blur": {
+        "precision": 0.9221556886227545,
+        "recall": 1.0,
+        "f1": 0.9595015576323989,
+        "support": 154
+      },
+      "scratch": {
+        "precision": 0.9933333333333333,
+        "recall": 0.9551282051282052,
+        "f1": 0.9738562091503268,
+        "support": 156
+      },
+      "missing": {
+        "precision": 0.8703703703703703,
+        "recall": 0.6911764705882353,
+        "f1": 0.7704918032786884,
+        "support": 136
+      },
+      "irregular": {
+        "precision": 0.6896551724137931,
+        "recall": 0.8928571428571429,
+        "f1": 0.7782101167315175,
+        "support": 112
+      }
+    },
+    "confusion_matrix": [
+      [
+        488,
+        0,
+        9,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        193,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        154,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        149,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        94,
+        41
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        11,
+        100
+      ]
+    ]
+  },
+  "end_to_end_six_class_metrics": {
+    "accuracy": 0.9416466826538769,
+    "macro_f1": 0.9113884706632428,
+    "balanced_accuracy": 0.9186605152036623,
+    "per_class": {
+      "clean": {
+        "precision": 1.0,
+        "recall": 0.9779559118236473,
+        "f1": 0.9888551165146909,
+        "support": 499
+      },
+      "noise": {
+        "precision": 1.0,
+        "recall": 0.9948453608247423,
+        "f1": 0.9974160206718347,
+        "support": 194
+      },
+      "blur": {
+        "precision": 0.9221556886227545,
+        "recall": 1.0,
+        "f1": 0.9595015576323989,
+        "support": 154
+      },
+      "scratch": {
+        "precision": 0.9933333333333333,
+        "recall": 0.9551282051282052,
+        "f1": 0.9738562091503268,
+        "support": 156
+      },
+      "missing": {
+        "precision": 0.8703703703703703,
+        "recall": 0.6911764705882353,
+        "f1": 0.7704918032786884,
+        "support": 136
+      },
+      "irregular": {
+        "precision": 0.6896551724137931,
+        "recall": 0.8928571428571429,
+        "f1": 0.7782101167315175,
+        "support": 112
+      }
+    },
+    "confusion_matrix": [
+      [
+        488,
+        0,
+        9,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        193,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        154,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        149,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        94,
+        41
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        11,
+        100
+      ]
+    ]
+  },
+  "specialist_route_metrics": {
+    "accuracy": 0.9832134292565947,
+    "macro_f1": 0.9803329664225927,
+    "balanced_accuracy": 0.9839729923295126,
+    "per_class": {
+      "preserve": {
+        "precision": 1.0,
+        "recall": 0.9779559118236473,
+        "f1": 0.9888551165146909,
+        "support": 499
+      },
+      "denoise": {
+        "precision": 1.0,
+        "recall": 0.9948453608247423,
+        "f1": 0.9974160206718347,
+        "support": 194
+      },
+      "deblur": {
+        "precision": 0.9221556886227545,
+        "recall": 1.0,
+        "f1": 0.9595015576323989,
+        "support": 154
+      },
+      "scratch_inpaint": {
+        "precision": 0.9933333333333333,
+        "recall": 0.9551282051282052,
+        "f1": 0.9738562091503268,
+        "support": 156
+      },
+      "inpaint": {
+        "precision": 0.9723320158102767,
+        "recall": 0.9919354838709677,
+        "f1": 0.9820359281437127,
+        "support": 248
+      }
+    },
+    "confusion_matrix": [
+      [
+        488,
+        0,
+        9,
+        1,
+        1
+      ],
+      [
+        0,
+        193,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        154,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        149,
+        6
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        246
+      ]
+    ]
+  },
+  "routed_damaged_classifier_accuracy": 0.9175531914893617,
+  "routed_damaged_specialist_accuracy": 0.9867021276595744,
+  "mask_quality_by_damage_class": {
+    "noise": {
+      "count": 194,
+      "mean_iou": 0.9890692820004952,
+      "mean_dice": 0.9935174406849469,
+      "median_iou": 0.9952916258152633,
+      "median_dice": 0.997640257629737
+    },
+    "blur": {
+      "count": 154,
+      "mean_iou": 0.9607798740182439,
+      "mean_dice": 0.9710302434628103,
+      "median_iou": 0.9930609653021034,
+      "median_dice": 0.9965184013997028
+    },
+    "scratch": {
+      "count": 156,
+      "mean_iou": 0.9892663850114581,
+      "mean_dice": 0.9917068313911469,
+      "median_iou": 0.9992636470911358,
+      "median_dice": 0.9996316879274498
+    },
+    "missing": {
+      "count": 136,
+      "mean_iou": 0.9798702271328565,
+      "mean_dice": 0.9853847129922914,
+      "median_iou": 0.998902253060748,
+      "median_dice": 0.9994508248077452
+    },
+    "irregular": {
+      "count": 112,
+      "mean_iou": 0.9890016206660018,
+      "mean_dice": 0.9941041685878546,
+      "median_iou": 0.9975009872608103,
+      "median_dice": 0.9987489303097679
+    }
+  },
+  "specialist_mapping": {
+    "clean": "preserve",
+    "noise": "denoise",
+    "blur": "deblur",
+    "scratch": "scratch_inpaint",
+    "missing": "inpaint",
+    "irregular": "inpaint"
+  },
+  "important_note": "Ground-truth masks were used only for segmentation scoring. Classifier inference used only frozen 28J predicted masks.",
+  "holdout_status": {
+    "29a_test": "UNTOUCHED",
+    "28j_n_external": "UNTOUCHED"
+  },
+  "predictions_csv": "results/experiment_29a_4/predictions.csv",
+  "total_seconds": 54.09366965293884
+}

@@ -1,0 +1,125 @@
+{
+  "experiment": "29F-C1",
+  "status": "PASS_29F_C1",
+  "purpose": "Frozen multi-specialist production system integration validation.",
+  "evaluation_source": "29A test split only",
+  "samples_per_ground_truth_class": 30,
+  "total_samples": 180,
+  "no_29c_29d_29e_final_holdout_reuse": true,
+  "system": {
+    "successful_samples": 180,
+    "successful_fraction": 1.0,
+    "route_mapping_correct": 180,
+    "shape_preserved": 180,
+    "uint8_outputs": 180,
+    "finite_outputs": 180,
+    "rgb_outputs": 180,
+    "preserve_routes": 31,
+    "preserve_pixel_identical": 31
+  },
+  "routing_diagnostics": {
+    "ground_truth_exact_class_correct": 168,
+    "ground_truth_exact_class_accuracy": 0.9333333333333333,
+    "ground_truth_operational_correct": 178,
+    "ground_truth_operational_accuracy": 0.9888888888888889,
+    "predicted_class_counts": {
+      "clean": 31,
+      "noise": 30,
+      "blur": 29,
+      "scratch": 31,
+      "irregular": 37,
+      "missing": 22
+    },
+    "specialist_counts": {
+      "preserve": 31,
+      "denoise": 30,
+      "deblur": 29,
+      "scratch_inpaint": 31,
+      "inpaint": 59
+    }
+  },
+  "by_ground_truth_class": {
+    "clean": {
+      "count": 30,
+      "exact_class_correct": 30,
+      "exact_class_accuracy": 1.0,
+      "operational_class_correct": 30,
+      "operational_class_accuracy": 1.0,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    },
+    "noise": {
+      "count": 30,
+      "exact_class_correct": 30,
+      "exact_class_accuracy": 1.0,
+      "operational_class_correct": 30,
+      "operational_class_accuracy": 1.0,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    },
+    "blur": {
+      "count": 30,
+      "exact_class_correct": 29,
+      "exact_class_accuracy": 0.9666666666666667,
+      "operational_class_correct": 29,
+      "operational_class_accuracy": 0.9666666666666667,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    },
+    "scratch": {
+      "count": 30,
+      "exact_class_correct": 30,
+      "exact_class_accuracy": 1.0,
+      "operational_class_correct": 30,
+      "operational_class_accuracy": 1.0,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    },
+    "missing": {
+      "count": 30,
+      "exact_class_correct": 21,
+      "exact_class_accuracy": 0.7,
+      "operational_class_correct": 30,
+      "operational_class_accuracy": 1.0,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    },
+    "irregular": {
+      "count": 30,
+      "exact_class_correct": 28,
+      "exact_class_accuracy": 0.9333333333333333,
+      "operational_class_correct": 29,
+      "operational_class_accuracy": 0.9666666666666667,
+      "system_pass_count": 30,
+      "system_pass_fraction": 1.0
+    }
+  },
+  "criteria": {
+    "all_180_samples_completed": true,
+    "all_samples_system_pass": true,
+    "all_predicted_classes_map_to_correct_specialist": true,
+    "all_output_shapes_preserved": true,
+    "all_outputs_uint8": true,
+    "all_outputs_finite": true,
+    "all_outputs_rgb": true,
+    "all_preserve_outputs_pixel_identical": true,
+    "all_six_ground_truth_classes_present": true
+  },
+  "all_pass": true,
+  "frozen_artifacts": {
+    "pipeline_sha256": "2d21d93dca5ea6532f4f9192060c5f610c14d6ce7b1ee5cb10e05fcb40d55f87",
+    "release_candidate_freeze_sha256": "774c1c5b34dffa350ed7a9d03d40c8ca8e1d5f79484e87761016b2616d858f22",
+    "detector_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+    "classifier_sha256": "2c7f4e796fd75616c55352c6a6d6a272a4936fc0875acf7fed08b123c14dde37",
+    "denoiser_sha256": "4e2314dae77bb907184da6e2ac625b921491d6b33de26a52512eff1c6bb37fbd",
+    "deblur_sha256": "71754c8deda6519604f640a18c6f0685bb45f5c8031419a11b90406adeb503eb"
+  },
+  "post_validation_integrity": {
+    "pipeline_unchanged": true,
+    "release_freeze_unchanged": true,
+    "pipeline_sha256": "2d21d93dca5ea6532f4f9192060c5f610c14d6ce7b1ee5cb10e05fcb40d55f87",
+    "release_freeze_sha256": "774c1c5b34dffa350ed7a9d03d40c8ca8e1d5f79484e87761016b2616d858f22"
+  },
+  "selection_sha256": "ab2a3b09c4cf232555ec83357350f62e96901c398987382dbccbf093346a9ce0",
+  "per_sample_sha256": "0e572f5872c3882d1303b221340a334c903125d937ff975ec7fd790cb85e5334"
+}

@@ -1,8 +1,8 @@
 {
   "pipeline": "final_multispecialist_restoration_pipeline_30b",
   "status": "COMPLETE",
-  "input_path": "D:\\VS code projects\\genai-image-restoration\\deployment\\genai-restoration-30b-production\\demo_images\\04_scratch_input.png",
-  "output_path": "D:\\VS code projects\\genai-image-restoration\\deployment\\genai-restoration-30b-production\\example_results\\04_scratch_restored.png",
+  "input_path": "demo_images/04_scratch_input.png",
+  "output_path": "example_results/04_scratch_restored.png",
   "image_width": 512,
   "image_height": 512,
   "detector": {
@@ -45,14 +45,14 @@
   "specialist_configuration": {
     "noise": {
       "type": "Restormer_30B_finetuned",
-      "checkpoint": "D:\\VS code projects\\genai-image-restoration\\deployment\\genai-restoration-30b-production\\models\\experiment_30b_noise_specialist\\best_noise_specialist.pt",
+      "checkpoint": "models/experiment_30b_noise_specialist/best_noise_specialist.pt",
       "checkpoint_epoch": null,
       "checkpoint_validation_psnr": null,
       "localization": "frozen_28j_feathered_predicted_mask"
     },
     "blur": {
       "type": "Restormer",
-      "checkpoint": "D:\\VS code projects\\genai-image-restoration\\deployment\\genai-restoration-30b-production\\models\\experiment_29b_deblur_specialist\\best_motion_gaussian_finetune.pt",
+      "checkpoint": "models/experiment_29b_deblur_specialist/best_motion_gaussian_finetune.pt",
       "tile_size": 512,
       "tile_overlap": 32,
       "localization": "hard_binary_predicted_mask"

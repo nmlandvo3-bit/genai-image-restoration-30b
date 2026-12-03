@@ -1,0 +1,200 @@
+{
+  "experiment": "28J-AF",
+  "status": "NO_AE_CANDIDATE_PASSED",
+  "baseline_regression": {
+    "clean_false_routes_pass": true,
+    "damaged_routes_pass": true,
+    "mean_iou_pass": true,
+    "overall_pass": true
+  },
+  "baseline": {
+    "clean_false_routes": 24,
+    "clean_false_route_rate": 0.024,
+    "damaged_routes": 46,
+    "damaged_routing_recall": 0.92,
+    "mean_iou": 0.6345695599046919,
+    "runtime_seconds": 498.6210637999902
+  },
+  "candidates": {
+    "AE_EPOCH_01": {
+      "clean_false_routes": 9,
+      "clean_false_route_rate": 0.009,
+      "damaged_routes": 43,
+      "damaged_routing_recall": 0.86,
+      "mean_iou": 0.6843072612502037,
+      "runtime_seconds": 481.7887602999981,
+      "overall_iou_drop": -0.04973770134551181,
+      "checks": {
+        "clean_pass": true,
+        "damaged_routes_pass": false,
+        "overall_iou_pass": true,
+        "family_route_pass": false,
+        "family_iou_pass": false
+      },
+      "family_checks": [
+        {
+          "family": "blur_region",
+          "route_loss": 0,
+          "iou_drop": -0.059837502396886455,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "irregular_missing",
+          "route_loss": 0,
+          "iou_drop": -0.17763821670857172,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "missing_region",
+          "route_loss": 0,
+          "iou_drop": -0.11934925831417814,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "noise_region",
+          "route_loss": 0,
+          "iou_drop": 0.010504769912966117,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "scratch",
+          "route_loss": 3,
+          "iou_drop": 0.09763170077911058,
+          "route_pass": false,
+          "iou_pass": false
+        }
+      ],
+      "candidate_pass": false
+    },
+    "AE_EPOCH_02": {
+      "clean_false_routes": 28,
+      "clean_false_route_rate": 0.028,
+      "damaged_routes": 47,
+      "damaged_routing_recall": 0.94,
+      "mean_iou": 0.7805622453281573,
+      "runtime_seconds": 478.45034759999544,
+      "overall_iou_drop": -0.14599268542346544,
+      "checks": {
+        "clean_pass": false,
+        "damaged_routes_pass": true,
+        "overall_iou_pass": true,
+        "family_route_pass": true,
+        "family_iou_pass": true
+      },
+      "family_checks": [
+        {
+          "family": "blur_region",
+          "route_loss": 0,
+          "iou_drop": -0.13157902625148554,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "irregular_missing",
+          "route_loss": 0,
+          "iou_drop": -0.3110481027089377,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "missing_region",
+          "route_loss": -1,
+          "iou_drop": -0.21179310417648883,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "noise_region",
+          "route_loss": 0,
+          "iou_drop": -0.013254909104472468,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "scratch",
+          "route_loss": 0,
+          "iou_drop": -0.06228828487594276,
+          "route_pass": true,
+          "iou_pass": true
+        }
+      ],
+      "candidate_pass": false
+    },
+    "AE_EPOCH_03": {
+      "clean_false_routes": 24,
+      "clean_false_route_rate": 0.024,
+      "damaged_routes": 47,
+      "damaged_routing_recall": 0.94,
+      "mean_iou": 0.7605199963055255,
+      "runtime_seconds": 478.9234206999972,
+      "overall_iou_drop": -0.1259504364008336,
+      "checks": {
+        "clean_pass": false,
+        "damaged_routes_pass": true,
+        "overall_iou_pass": true,
+        "family_route_pass": true,
+        "family_iou_pass": true
+      },
+      "family_checks": [
+        {
+          "family": "blur_region",
+          "route_loss": 0,
+          "iou_drop": -0.10654656827432407,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "irregular_missing",
+          "route_loss": 0,
+          "iou_drop": -0.30048892582241327,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "missing_region",
+          "route_loss": -1,
+          "iou_drop": -0.21166790294888088,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "noise_region",
+          "route_loss": 0,
+          "iou_drop": -0.01015504295776093,
+          "route_pass": true,
+          "iou_pass": true
+        },
+        {
+          "family": "scratch",
+          "route_loss": 0,
+          "iou_drop": -0.000893742000788178,
+          "route_pass": true,
+          "iou_pass": true
+        }
+      ],
+      "candidate_pass": false
+    }
+  },
+  "passing_candidates": [],
+  "selected_candidate": null,
+  "selection_rule": "fewest clean false routes, then most damaged routes, then highest mean IoU",
+  "configuration": {
+    "tile_size": 640,
+    "overlap": 0.125,
+    "mask_threshold": 0.5,
+    "route_gate": 0.0005
+  },
+  "acceptance": {
+    "maximum_clean_false_routes": 15,
+    "minimum_damaged_routes": 46,
+    "maximum_iou_drop": 0.02,
+    "maximum_family_route_loss": 1,
+    "maximum_family_iou_drop": 0.05
+  },
+  "final_clean_250_used": false,
+  "production_modified": false
+}

@@ -1,0 +1,6 @@
+# Preserve byte-exact experimental evidence.
+*.json -text
+*.csv -text
+
+# Accept original Windows CRLF line endings.
+results/experiment_30b_noise_specialist/training_history.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

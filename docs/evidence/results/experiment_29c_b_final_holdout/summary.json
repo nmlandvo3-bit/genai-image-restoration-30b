@@ -1,0 +1,178 @@
+{
+  "experiment": "29C-B",
+  "status": "FINAL_HOLDOUT_COMPLETE",
+  "final_decision": "PASS_FINAL_29C",
+  "first_final_use": true,
+  "holdout_sources": 108,
+  "production_inputs": 216,
+  "clean_safety": {
+    "detector_false_routes": 2,
+    "detector_false_route_rate": 0.018518518518518517,
+    "deblur_routes": 2,
+    "deblur_route_rate": 0.018518518518518517,
+    "pixel_identical_outputs": 108,
+    "pixel_identical_fraction": 1.0
+  },
+  "blur_routing": {
+    "detector_routes": 106,
+    "detector_route_recall": 0.9814814814814815,
+    "classifier_blur_correct": 106,
+    "classifier_blur_accuracy_all": 0.9814814814814815,
+    "end_to_end_deblur_routes": 106,
+    "end_to_end_deblur_route_rate": 0.9814814814814815
+  },
+  "mask_quality": {
+    "mean_precision": 0.9738602497343455,
+    "mean_recall": 0.9690909819684225,
+    "mean_iou": 0.953493451101499,
+    "median_iou": 0.994639616681722,
+    "mean_dice": 0.9652163064839351
+  },
+  "restoration": {
+    "baseline_inside_psnr": 21.190756981672386,
+    "oracle_inside_psnr_delta_db": 2.761652903882446,
+    "predicted_mask_inside_psnr_delta_db": 2.732743117589875,
+    "predicted_mask_penalty_vs_oracle_db": -0.028909786292571158,
+    "end_to_end_inside_psnr_delta_db": 2.731563727531086,
+    "end_to_end_whole_psnr_delta_db": 2.725693914107526,
+    "end_to_end_outside_mae": 0.0017397107698191678,
+    "end_to_end_improved_count": 102,
+    "end_to_end_improved_fraction": 0.9444444444444444
+  },
+  "acceptance": {
+    "criteria_sha256": "f74be6d8a02b19185616597642a4c5154b347f03ad834af9cbc94a9c86ad267a",
+    "criteria": [
+      {
+        "name": "clean_detector_false_route_rate",
+        "direction": "<=",
+        "value": 0.018518518518518517,
+        "threshold": 0.05,
+        "passed": true
+      },
+      {
+        "name": "clean_deblur_route_rate",
+        "direction": "<=",
+        "value": 0.018518518518518517,
+        "threshold": 0.03,
+        "passed": true
+      },
+      {
+        "name": "clean_pixel_identical_fraction",
+        "direction": ">=",
+        "value": 1.0,
+        "threshold": 0.97,
+        "passed": true
+      },
+      {
+        "name": "blur_detector_route_recall",
+        "direction": ">=",
+        "value": 0.9814814814814815,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "classifier_blur_accuracy_all",
+        "direction": ">=",
+        "value": 0.9814814814814815,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "end_to_end_deblur_route_rate",
+        "direction": ">=",
+        "value": 0.9814814814814815,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "mean_mask_precision",
+        "direction": ">=",
+        "value": 0.9738602497343455,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "mean_mask_recall",
+        "direction": ">=",
+        "value": 0.9690909819684225,
+        "threshold": 0.9,
+        "passed": true
+      },
+      {
+        "name": "mean_mask_iou",
+        "direction": ">=",
+        "value": 0.953493451101499,
+        "threshold": 0.85,
+        "passed": true
+      },
+      {
+        "name": "oracle_inside_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.761652903882446,
+        "threshold": 1.5,
+        "passed": true
+      },
+      {
+        "name": "predicted_mask_inside_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.732743117589875,
+        "threshold": 1.4,
+        "passed": true
+      },
+      {
+        "name": "predicted_mask_penalty_vs_oracle_db",
+        "direction": ">=",
+        "value": -0.028909786292571158,
+        "threshold": -0.5,
+        "passed": true
+      },
+      {
+        "name": "end_to_end_inside_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.731563727531086,
+        "threshold": 1.5,
+        "passed": true
+      },
+      {
+        "name": "end_to_end_whole_psnr_delta_db",
+        "direction": ">=",
+        "value": 2.725693914107526,
+        "threshold": 1.5,
+        "passed": true
+      },
+      {
+        "name": "end_to_end_outside_mae",
+        "direction": "<=",
+        "value": 0.0017397107698191678,
+        "threshold": 0.02,
+        "passed": true
+      },
+      {
+        "name": "end_to_end_improved_fraction",
+        "direction": ">=",
+        "value": 0.9444444444444444,
+        "threshold": 0.9,
+        "passed": true
+      }
+    ],
+    "all_pass": true
+  },
+  "frozen_chain": {
+    "a1_freeze_sha256": "1caa7b121ffd7c529663982a22bd0f8b80c6aa39d01733ef8e4cf81681668cf6",
+    "holdout_manifest_sha256": "05869d51043e1078c3f9ec61044a464fc248a6dfa716f0d9a4a276a6b530e43f",
+    "a2_per_sample_sha256": "8745b1307d2738f8c1430a60d7118a4eecb71e25ae522c2373415cb7d8562210",
+    "a2_summary_sha256": "bb094cc6a454622535e0efb38c54f66e502cb80d4926df25e9317d626d490df4",
+    "a2_freeze_sha256": "7150c1c54df765e9b21d9c70bb410a7652633f10503d7d41c271e27956690213",
+    "acceptance_sha256": "f74be6d8a02b19185616597642a4c5154b347f03ad834af9cbc94a9c86ad267a",
+    "detector_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+    "classifier_sha256": "2c7f4e796fd75616c55352c6a6d6a272a4936fc0875acf7fed08b123c14dde37",
+    "deblur_sha256": "71754c8deda6519604f640a18c6f0685bb45f5c8031419a11b90406adeb503eb",
+    "access_marker_sha256": "417723a7e7af29cf1999bf02cdf1c365224fab0e635867b17a0164a9a464bb2b"
+  },
+  "holdout_policy": {
+    "used_for_model_selection": false,
+    "used_for_threshold_selection": false,
+    "used_for_training": false,
+    "post_holdout_tuning_permitted": false
+  }
+}

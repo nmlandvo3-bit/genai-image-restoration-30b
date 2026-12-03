@@ -1,0 +1,40 @@
+{
+  "experiment": "28J-AJ2-CORRECTED",
+  "status": "PASS_PRODUCTION_DETECTOR_PARITY",
+  "correction_reason": "Original AJ2 compared production routing at frozen gate 0.0025 against AF CSV reference_route flags generated at gate 0.0005. Reference routes were recomputed from the unchanged AF mask fractions using the frozen 0.0025 gate.",
+  "frozen_routing_gate": 0.0025,
+  "production_source_sha256": "44864649e62077aa716e93ecf366e3b95e61d11f3ead8bf0ff176e7042a5a9bc",
+  "detector_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+  "old_deployment_sha256": "bf0ed3d9462399c43b1f5dfd611a1140f2e21fd0878179e3e7cbb2af406d3375",
+  "clean": {
+    "samples": 1000,
+    "reference_routes_recomputed": 13,
+    "production_routes": 13,
+    "route_mismatches": 0,
+    "fraction_mismatches": 0,
+    "maximum_fraction_difference": 0.0
+  },
+  "damaged": {
+    "samples": 50,
+    "reference_routes_recomputed": 46,
+    "production_routes": 46,
+    "route_mismatches": 0,
+    "fraction_mismatches": 0,
+    "metric_mismatches": 0,
+    "maximum_fraction_difference": 0.0,
+    "maximum_metric_difference": 0.0
+  },
+  "checks": {
+    "clean_fraction_parity": true,
+    "clean_route_parity": true,
+    "clean_route_count": true,
+    "damaged_fraction_parity": true,
+    "damaged_route_parity": true,
+    "damaged_route_count": true,
+    "damaged_metric_parity": true
+  },
+  "inference_rerun": false,
+  "restormer_executed": false,
+  "threshold_tuning_performed": false,
+  "final_clean_250_used": false
+}

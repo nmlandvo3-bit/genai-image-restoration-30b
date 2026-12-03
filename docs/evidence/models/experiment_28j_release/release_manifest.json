@@ -1,0 +1,30 @@
+{
+  "release": "28J-final-detector",
+  "model": "DamageUNetImproved",
+  "source_experiment": "28J-AE",
+  "source_candidate": "AE_EPOCH_02",
+  "source_checkpoint": "models/experiment_28j_ae_frozen_bn_detector/epoch_02.pt",
+  "release_checkpoint": "models/experiment_28j_release/damage_detector_28j_final.pt",
+  "checkpoint_sha256": "1f32439e6e86ec75d07c7e29c73f0b4590670ec8c44a83f16bb5764b97da300e",
+  "base_channels": 48,
+  "detector_input": 512,
+  "pixel_mask_threshold": 0.5,
+  "native_tile_size": 640,
+  "overlap_fraction": 0.125,
+  "routing_gate": 0.0025,
+  "routing_comparison": ">=",
+  "development_results": {
+    "clean_false_routes": "13/1000",
+    "damaged_routes": "46/50",
+    "mean_damaged_iou": 0.7805622453281573
+  },
+  "final_clean_confirmation": {
+    "samples": 250,
+    "false_routes": 0,
+    "observed_false_route_rate": 0.0,
+    "status": "PASS_FINAL_CLEAN_CONFIRMATION"
+  },
+  "final_holdout_consumed": true,
+  "further_threshold_tuning_allowed": false,
+  "production_integrated": false
+}
